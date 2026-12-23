@@ -1,0 +1,28 @@
+# Git ignore rules - NEVER commit secrets or build artifacts
+.env
+.env.*
+!.env.example
+*.env.local
+application-secret.yml
+application-secret.yaml
+
+# Java / Maven
+target/
+*.jar
+*.jar.original
+*.war
+*.class
+.idea/
+*.iml
+.vscode/
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# Local runtime storage
+runtime-data/
+*.db

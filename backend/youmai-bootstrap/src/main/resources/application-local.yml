@@ -1,0 +1,9 @@
+# 零 Docker 极速本地开发配置（直连本地 MySQL 8.0 + Redis 6379，排除 RocketMQ 自动连接）
+spring:
+  autoconfigure:
+    exclude:
+      - org.apache.rocketmq.spring.autoconfigure.RocketMQAutoConfiguration
+
+youmai:
+  rocketmq:
+    enabled: false

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.youmai.erp</groupId>
+        <artifactId>youmai-crossborder-erp</artifactId>
+        <version>1.0.0</version>
+    </parent>
+    <artifactId>youmai-oms</artifactId>
+    <dependencies>
+        <dependency>
+            <groupId>com.youmai.erp</groupId>
+            <artifactId>youmai-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.youmai.erp</groupId>
+            <artifactId>youmai-inventory</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.youmai.erp</groupId>
+            <artifactId>youmai-channel</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.youmai.erp</groupId>
+            <artifactId>youmai-mock-sandbox</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.alibaba.cola</groupId>
+            <artifactId>cola-component-statemachine</artifactId>
+        </dependency>
+    </dependencies>
+</project>
